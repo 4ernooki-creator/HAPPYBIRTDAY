@@ -1,6 +1,8 @@
 body {
   background-image: url('stars.jpg'); 
   background-repeat: repeat; 
+  backgound-width: 20 px;
+  backgound-height: 18 px;
 }
 
 body {
